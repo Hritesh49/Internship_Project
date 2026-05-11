@@ -1,0 +1,1 @@
+{"uuid":"2a4e8baa-a047-4b37-80fb-7b3f8d51e667","name":"tests.GiftCardTest.init","children":["b996ef3d-5515-4c0d-a096-64d02569eede"],"description":"","befores":[{"name":"init","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1778522099322,"stop":1778522099328}],"afters":[],"start":1778522099322,"stop":1778522099328}

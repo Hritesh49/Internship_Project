@@ -1,0 +1,1 @@
+{"uuid":"0e258f36-9928-4a82-b2f5-b45a27682195","name":"tests.BookShelvesTest.init","children":["04c2edfb-1c85-4513-8863-b293664fe3a8"],"description":"","befores":[{"name":"init","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1778522496630,"stop":1778522496632}],"afters":[],"start":1778522496630,"stop":1778522496632}

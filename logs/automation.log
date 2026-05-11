@@ -1,0 +1,393 @@
+2026-05-11 23:31:24 INFO  tests.GiftCardTest - ===== TEST STARTED =====
+2026-05-11 23:31:24 INFO  tests.BookShelvesTest - ===== TEST STARTED =====
+2026-05-11 23:31:32 INFO  tests.GiftCardTest - Browser launched successfully
+2026-05-11 23:31:33 INFO  org.example.pages.GiftcardsPage - Initialized Page : GiftcardsPage
+2026-05-11 23:31:34 INFO  tests.TestListener - TEST STARTED : validateGiftCard
+2026-05-11 23:31:34 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:31:34 INFO  org.example.pages.HomePage - Gift Card link clicked
+2026-05-11 23:31:35 INFO  tests.BookShelvesTest - Browser launched successfully
+2026-05-11 23:31:35 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:31:35 INFO  tests.TestListener - TEST STARTED : openBookPage
+2026-05-11 23:31:35 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:31:36 INFO  org.example.pages.HomePage - Bookshelves searched
+2026-05-11 23:31:36 INFO  org.example.pages.BookShelvesPage - Navigated to Bookshelves Page
+2026-05-11 23:31:36 INFO  tests.TestListener - TEST PASSED : openBookPage
+2026-05-11 23:31:36 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:31:36 INFO  tests.TestListener - TEST STARTED : clickFilter
+2026-05-11 23:31:37 INFO  org.example.pages.BookShelvesPage - Filter button clicked
+2026-05-11 23:31:37 INFO  tests.TestListener - TEST PASSED : clickFilter
+2026-05-11 23:31:37 INFO  tests.BookShelvesTest - Browser closed
+2026-05-11 23:31:38 INFO  org.example.pages.GiftcardsPage - Gift Card Page Opened
+2026-05-11 23:31:38 INFO  org.example.pages.GiftcardsPage - Gift Card Details Entered
+2026-05-11 23:31:38 INFO  org.example.pages.GiftcardsPage - Theme Selected
+2026-05-11 23:31:39 INFO  org.example.pages.GiftcardsPage - Sender Details Entered
+2026-05-11 23:31:40 INFO  org.example.pages.GiftcardsPage - Receiver Details Entered
+2026-05-11 23:31:40 INFO  tests.TestListener - TEST PASSED : validateGiftCard
+2026-05-11 23:31:41 INFO  tests.GiftCardTest - Browser closed
+2026-05-11 23:31:41 INFO  tests.HomePageTest - ===== TEST STARTED =====
+2026-05-11 23:31:48 INFO  tests.HomePageTest - Browser launched successfully
+2026-05-11 23:31:48 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:31:48 INFO  tests.TestListener - TEST STARTED : testLivingMenu
+2026-05-11 23:31:49 INFO  org.example.pages.HomePage - Living menu hovered
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage - Living Menu Items
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage - Seating & Chairs
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Chairs
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Lounge Chairs
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Accent Chairs
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Arm Chairs
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Wooden Chairs
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Rocking Chairs
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Gaming Chairs
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Benches
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Ottomans
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Loveseats
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage - Tables
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Coffee Tables
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Side Tables
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Console table
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Breakfast Tables
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> C Tables
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Drink Tables
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage - Living Storage
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Shoe Racks
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> TV Units
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Bookshelves
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Chest of Drawers
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Cabinet & Sideboards
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Showcases
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Wall Shelves
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Prayer Units
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Room Divider
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage - Balcony And Outdoor
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Balcony Sets
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Balcony Chairs
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Outdoor Tables
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Swings
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage - New Arrivals
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Oasis Collection
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Terra Collection
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Astra Collection
+2026-05-11 23:31:50 INFO  org.example.pages.HomePage -  -> Dawn Collection
+2026-05-11 23:31:50 INFO  tests.TestListener - TEST PASSED : testLivingMenu
+2026-05-11 23:31:50 INFO  tests.HomePageTest - Browser closed
+2026-05-11 23:37:51 INFO  tests.BookShelvesTest - ===== TEST STARTED =====
+2026-05-11 23:37:57 INFO  tests.BookShelvesTest - Browser launched successfully
+2026-05-11 23:37:57 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:37:57 INFO  tests.TestListener - TEST STARTED : openBookPage
+2026-05-11 23:37:57 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:37:58 INFO  org.example.pages.HomePage - Bookshelves searched
+2026-05-11 23:37:58 INFO  org.example.pages.BookShelvesPage - Navigated to Bookshelves Page
+2026-05-11 23:37:58 INFO  tests.TestListener - TEST PASSED : openBookPage
+2026-05-11 23:37:58 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:37:58 INFO  tests.TestListener - TEST STARTED : clickFilter
+2026-05-11 23:37:59 INFO  org.example.pages.BookShelvesPage - Filter button clicked
+2026-05-11 23:37:59 INFO  tests.TestListener - TEST PASSED : clickFilter
+2026-05-11 23:37:59 INFO  tests.BookShelvesTest - Browser closed
+2026-05-11 23:37:59 INFO  tests.HomePageTest - ===== TEST STARTED =====
+2026-05-11 23:37:59 INFO  tests.GiftCardTest - ===== TEST STARTED =====
+2026-05-11 23:38:07 INFO  tests.GiftCardTest - Browser launched successfully
+2026-05-11 23:38:09 INFO  org.example.pages.GiftcardsPage - Initialized Page : GiftcardsPage
+2026-05-11 23:38:09 INFO  tests.TestListener - TEST STARTED : validateGiftCard
+2026-05-11 23:38:09 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:38:09 INFO  org.example.pages.HomePage - Gift Card link clicked
+2026-05-11 23:38:11 INFO  tests.HomePageTest - Browser launched successfully
+2026-05-11 23:38:11 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:38:11 INFO  tests.TestListener - TEST STARTED : testLivingMenu
+2026-05-11 23:38:12 INFO  org.example.pages.HomePage - Living menu hovered
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage - Living Menu Items
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage - Seating & Chairs
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Chairs
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Lounge Chairs
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Accent Chairs
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Arm Chairs
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Wooden Chairs
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Rocking Chairs
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Gaming Chairs
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Benches
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Ottomans
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Loveseats
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage - Tables
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Coffee Tables
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Side Tables
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Console table
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Breakfast Tables
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> C Tables
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Drink Tables
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage - Living Storage
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Shoe Racks
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> TV Units
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Bookshelves
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Chest of Drawers
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Cabinet & Sideboards
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Showcases
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Wall Shelves
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Prayer Units
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Room Divider
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage - Balcony And Outdoor
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Balcony Sets
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Balcony Chairs
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Outdoor Tables
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Swings
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage - New Arrivals
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Oasis Collection
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Terra Collection
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Astra Collection
+2026-05-11 23:38:13 INFO  org.example.pages.HomePage -  -> Dawn Collection
+2026-05-11 23:38:13 INFO  tests.TestListener - TEST PASSED : testLivingMenu
+2026-05-11 23:38:14 INFO  tests.HomePageTest - Browser closed
+2026-05-11 23:38:14 INFO  org.example.pages.GiftcardsPage - Gift Card Page Opened
+2026-05-11 23:38:15 INFO  org.example.pages.GiftcardsPage - Gift Card Details Entered
+2026-05-11 23:38:15 INFO  org.example.pages.GiftcardsPage - Theme Selected
+2026-05-11 23:38:16 INFO  org.example.pages.GiftcardsPage - Sender Details Entered
+2026-05-11 23:38:17 INFO  org.example.pages.GiftcardsPage - Receiver Details Entered
+2026-05-11 23:38:17 ERROR tests.TestListener - TEST FAILED : validateGiftCard
+2026-05-11 23:38:17 ERROR tests.TestListener - java.lang.AssertionError: expected [Valid Email ID] but found [Invalid Email ID]
+2026-05-11 23:38:17 INFO  tests.GiftCardTest - Browser closed
+2026-05-11 23:41:01 INFO  tests.HomePageTest - ===== TEST STARTED =====
+2026-05-11 23:41:01 INFO  tests.GiftCardTest - ===== TEST STARTED =====
+2026-05-11 23:41:01 INFO  tests.BookShelvesTest - ===== TEST STARTED =====
+2026-05-11 23:41:12 INFO  tests.GiftCardTest - Browser launched successfully
+2026-05-11 23:41:14 INFO  org.example.pages.GiftcardsPage - Initialized Page : GiftcardsPage
+2026-05-11 23:41:14 INFO  tests.TestListener - TEST STARTED : validateGiftCard
+2026-05-11 23:41:14 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:41:14 INFO  tests.HomePageTest - Browser launched successfully
+2026-05-11 23:41:14 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:41:14 INFO  tests.TestListener - TEST STARTED : testLivingMenu
+2026-05-11 23:41:15 INFO  org.example.pages.HomePage - Gift Card link clicked
+2026-05-11 23:41:15 INFO  tests.BookShelvesTest - Browser launched successfully
+2026-05-11 23:41:15 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:41:15 INFO  tests.TestListener - TEST STARTED : openBookPage
+2026-05-11 23:41:15 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:41:15 INFO  org.example.pages.HomePage - Bookshelves searched
+2026-05-11 23:41:15 INFO  org.example.pages.BookShelvesPage - Navigated to Bookshelves Page
+2026-05-11 23:41:15 INFO  tests.TestListener - TEST PASSED : openBookPage
+2026-05-11 23:41:15 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:41:15 INFO  tests.TestListener - TEST STARTED : clickFilter
+2026-05-11 23:41:16 INFO  org.example.pages.HomePage - Living menu hovered
+2026-05-11 23:41:17 INFO  org.example.pages.BookShelvesPage - Filter button clicked
+2026-05-11 23:41:17 INFO  tests.TestListener - TEST PASSED : clickFilter
+2026-05-11 23:41:17 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:41:17 INFO  tests.TestListener - TEST STARTED : applyFilters
+2026-05-11 23:41:17 INFO  org.example.pages.BookShelvesPage - Applying filters
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage - Living Menu Items
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage - Seating & Chairs
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Chairs
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Lounge Chairs
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Accent Chairs
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Arm Chairs
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Wooden Chairs
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Rocking Chairs
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Gaming Chairs
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Benches
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Ottomans
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Loveseats
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage - Tables
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Coffee Tables
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Side Tables
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Console table
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Breakfast Tables
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> C Tables
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Drink Tables
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage - Living Storage
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Shoe Racks
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> TV Units
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Bookshelves
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Chest of Drawers
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Cabinet & Sideboards
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Showcases
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Wall Shelves
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Prayer Units
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Room Divider
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage - Balcony And Outdoor
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Balcony Sets
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Balcony Chairs
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Outdoor Tables
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Swings
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage - New Arrivals
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Oasis Collection
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Terra Collection
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Astra Collection
+2026-05-11 23:41:17 INFO  org.example.pages.HomePage -  -> Dawn Collection
+2026-05-11 23:41:17 INFO  tests.TestListener - TEST PASSED : testLivingMenu
+2026-05-11 23:41:17 INFO  tests.HomePageTest - Browser closed
+2026-05-11 23:41:18 INFO  org.example.pages.GiftcardsPage - Gift Card Page Opened
+2026-05-11 23:41:19 INFO  org.example.pages.GiftcardsPage - Gift Card Details Entered
+2026-05-11 23:41:19 INFO  org.example.pages.GiftcardsPage - Theme Selected
+2026-05-11 23:41:20 INFO  org.example.pages.GiftcardsPage - Sender Details Entered
+2026-05-11 23:41:21 INFO  org.example.pages.GiftcardsPage - Receiver Details Entered
+2026-05-11 23:41:21 ERROR tests.TestListener - TEST FAILED : validateGiftCard
+2026-05-11 23:41:21 ERROR tests.TestListener - java.lang.AssertionError: expected [Valid Email ID] but found [Invalid Email ID]
+2026-05-11 23:41:21 INFO  tests.GiftCardTest - Browser closed
+2026-05-11 23:41:22 INFO  org.example.pages.BookShelvesPage - Filters applied
+2026-05-11 23:41:22 INFO  tests.TestListener - TEST PASSED : applyFilters
+2026-05-11 23:41:22 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:41:22 INFO  tests.TestListener - TEST STARTED : printTopProducts
+2026-05-11 23:41:22 INFO  org.example.pages.BookShelvesPage - Top 3 Products
+2026-05-11 23:41:22 INFO  org.example.pages.BookShelvesPage - 1. Paxton Bookshelf in Amber Walnut Finish - Rs. 7999
+2026-05-11 23:41:22 INFO  org.example.pages.BookShelvesPage - 2. Tetris Solid Wood Bookshelf in Walnut Finish - Rs. 6999
+2026-05-11 23:41:22 INFO  org.example.pages.BookShelvesPage - 3. Austen Bookshelf Display Unit 45 Book Capacity Finish Amber Walnut - Rs. 9999
+2026-05-11 23:41:22 INFO  tests.TestListener - TEST PASSED : printTopProducts
+2026-05-11 23:41:22 INFO  tests.BookShelvesTest - Browser closed
+2026-05-11 23:47:24 INFO  tests.BookShelvesTest - ===== TEST STARTED =====
+2026-05-11 23:47:32 INFO  tests.BookShelvesTest - Browser launched successfully
+2026-05-11 23:47:32 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:47:32 INFO  tests.TestListener - TEST STARTED : openBookPage
+2026-05-11 23:47:32 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:47:32 INFO  org.example.pages.HomePage - Bookshelves searched
+2026-05-11 23:47:32 INFO  org.example.pages.BookShelvesPage - Navigated to Bookshelves Page
+2026-05-11 23:47:32 INFO  tests.TestListener - TEST PASSED : openBookPage
+2026-05-11 23:47:32 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:47:32 INFO  tests.TestListener - TEST STARTED : clickFilter
+2026-05-11 23:47:34 INFO  org.example.pages.BookShelvesPage - Filter button clicked
+2026-05-11 23:47:34 INFO  tests.TestListener - TEST PASSED : clickFilter
+2026-05-11 23:47:34 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:47:34 INFO  tests.TestListener - TEST STARTED : applyFilters
+2026-05-11 23:47:34 INFO  org.example.pages.BookShelvesPage - Applying filters
+2026-05-11 23:47:39 INFO  org.example.pages.BookShelvesPage - Filters applied
+2026-05-11 23:47:39 INFO  tests.TestListener - TEST PASSED : applyFilters
+2026-05-11 23:47:39 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-11 23:47:39 INFO  tests.TestListener - TEST STARTED : printTopProducts
+2026-05-11 23:47:39 INFO  org.example.pages.BookShelvesPage - Top 3 Products
+2026-05-11 23:47:39 INFO  tests.TestListener - TEST PASSED : printTopProducts
+2026-05-11 23:47:39 INFO  tests.BookShelvesTest - Browser closed
+2026-05-11 23:47:39 INFO  tests.GiftCardTest - ===== TEST STARTED =====
+2026-05-11 23:47:45 INFO  tests.GiftCardTest - Browser launched successfully
+2026-05-11 23:47:45 INFO  org.example.pages.GiftcardsPage - Initialized Page : GiftcardsPage
+2026-05-11 23:47:45 INFO  tests.TestListener - TEST STARTED : validateGiftCard
+2026-05-11 23:47:45 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:47:46 INFO  org.example.pages.HomePage - Gift Card link clicked
+2026-05-11 23:47:49 INFO  org.example.pages.GiftcardsPage - Gift Card Page Opened
+2026-05-11 23:47:50 INFO  org.example.pages.GiftcardsPage - Gift Card Details Entered
+2026-05-11 23:47:50 INFO  org.example.pages.GiftcardsPage - Theme Selected
+2026-05-11 23:47:51 INFO  org.example.pages.GiftcardsPage - Sender Details Entered
+2026-05-11 23:47:52 INFO  org.example.pages.GiftcardsPage - Receiver Details Entered
+2026-05-11 23:47:52 ERROR tests.TestListener - TEST FAILED : validateGiftCard
+2026-05-11 23:47:52 ERROR tests.TestListener - java.lang.AssertionError: expected [Valid Email ID] but found [Invalid Email ID]
+2026-05-11 23:47:52 INFO  tests.GiftCardTest - Browser closed
+2026-05-11 23:47:52 INFO  tests.HomePageTest - ===== TEST STARTED =====
+2026-05-11 23:47:59 INFO  tests.HomePageTest - Browser launched successfully
+2026-05-11 23:47:59 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-11 23:47:59 INFO  tests.TestListener - TEST STARTED : testLivingMenu
+2026-05-11 23:48:00 INFO  org.example.pages.HomePage - Living menu hovered
+2026-05-11 23:48:02 INFO  tests.TestListener - TEST PASSED : testLivingMenu
+2026-05-11 23:48:02 INFO  tests.HomePageTest - Browser closed
+2026-05-12 00:25:59 INFO  tests.BookShelvesTest - Browser launched successfully
+2026-05-12 00:25:59 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 00:25:59 INFO  tests.TestListener - TEST STARTED : openBookPage
+2026-05-12 00:25:59 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-12 00:26:00 INFO  org.example.pages.HomePage - Bookshelves searched
+2026-05-12 00:26:00 INFO  org.example.pages.BookShelvesPage - Navigated to Bookshelves Page
+2026-05-12 00:26:00 INFO  tests.TestListener - TEST PASSED : openBookPage
+2026-05-12 00:26:00 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 00:26:00 INFO  tests.TestListener - TEST STARTED : clickFilter
+2026-05-12 00:26:01 INFO  org.example.pages.BookShelvesPage - Filter button clicked
+2026-05-12 00:26:01 INFO  tests.TestListener - TEST PASSED : clickFilter
+2026-05-12 00:26:01 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 00:26:01 INFO  tests.TestListener - TEST STARTED : applyFilters
+2026-05-12 00:26:01 INFO  org.example.pages.BookShelvesPage - Applying filters
+2026-05-12 00:26:06 INFO  org.example.pages.BookShelvesPage - Filters applied
+2026-05-12 00:26:06 INFO  tests.TestListener - TEST PASSED : applyFilters
+2026-05-12 00:26:06 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 00:26:06 INFO  tests.TestListener - TEST STARTED : printTopProducts
+2026-05-12 00:26:07 INFO  org.example.pages.BookShelvesPage - Top 3 Products
+2026-05-12 00:26:07 INFO  tests.TestListener - TEST PASSED : printTopProducts
+2026-05-12 00:26:07 INFO  tests.BookShelvesTest - Browser closed
+2026-05-12 00:26:14 INFO  tests.GiftCardTest - Browser launched successfully
+2026-05-12 00:26:14 INFO  org.example.pages.GiftcardsPage - Initialized Page : GiftcardsPage
+2026-05-12 00:26:14 INFO  tests.TestListener - TEST STARTED : validateGiftCard
+2026-05-12 00:26:14 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-12 00:26:15 INFO  org.example.pages.HomePage - Gift Card link clicked
+2026-05-12 00:26:18 INFO  org.example.pages.GiftcardsPage - Gift Card Page Opened
+2026-05-12 00:26:19 INFO  org.example.pages.GiftcardsPage - Gift Card Details Entered
+2026-05-12 00:26:19 INFO  org.example.pages.GiftcardsPage - Theme Selected
+2026-05-12 00:26:20 INFO  org.example.pages.GiftcardsPage - Sender Details Entered
+2026-05-12 00:26:21 INFO  org.example.pages.GiftcardsPage - Receiver Details Entered
+2026-05-12 00:26:21 ERROR tests.TestListener - TEST FAILED : validateGiftCard
+2026-05-12 00:26:21 ERROR tests.TestListener - java.lang.AssertionError: expected [Valid Email ID] but found [Invalid Email ID]
+2026-05-12 00:26:21 INFO  tests.GiftCardTest - Browser closed
+2026-05-12 00:26:26 INFO  tests.HomePageTest - Browser launched successfully
+2026-05-12 00:26:26 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-12 00:26:26 INFO  tests.TestListener - TEST STARTED : testLivingMenu
+2026-05-12 00:26:27 INFO  org.example.pages.HomePage - Living menu hovered
+2026-05-12 00:26:28 INFO  tests.TestListener - TEST PASSED : testLivingMenu
+2026-05-12 00:26:28 INFO  tests.HomePageTest - Browser closed
+2026-05-12 00:34:38 INFO  tests.BookShelvesTest - Browser launched successfully
+2026-05-12 00:34:38 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 00:34:38 INFO  tests.TestListener - TEST STARTED : openBookPage
+2026-05-12 00:34:38 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-12 00:34:39 INFO  org.example.pages.HomePage - Bookshelves searched
+2026-05-12 00:34:39 INFO  org.example.pages.BookShelvesPage - Navigated to Bookshelves Page
+2026-05-12 00:34:39 INFO  tests.TestListener - TEST PASSED : openBookPage
+2026-05-12 00:34:39 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 00:34:39 INFO  tests.TestListener - TEST STARTED : clickFilter
+2026-05-12 00:34:40 INFO  org.example.pages.BookShelvesPage - Filter button clicked
+2026-05-12 00:34:40 INFO  tests.TestListener - TEST PASSED : clickFilter
+2026-05-12 00:34:40 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 00:34:40 INFO  tests.TestListener - TEST STARTED : applyFilters
+2026-05-12 00:34:40 INFO  org.example.pages.BookShelvesPage - Applying filters
+2026-05-12 00:34:45 INFO  org.example.pages.BookShelvesPage - Filters applied
+2026-05-12 00:34:45 INFO  tests.TestListener - TEST PASSED : applyFilters
+2026-05-12 00:34:45 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 00:34:45 INFO  tests.TestListener - TEST STARTED : printTopProducts
+2026-05-12 00:34:45 INFO  org.example.pages.BookShelvesPage - Top 3 Products
+2026-05-12 00:34:45 INFO  tests.TestListener - TEST PASSED : printTopProducts
+2026-05-12 00:34:45 INFO  tests.BookShelvesTest - Browser closed
+2026-05-12 00:34:52 INFO  tests.GiftCardTest - Browser launched successfully
+2026-05-12 00:34:52 INFO  org.example.pages.GiftcardsPage - Initialized Page : GiftcardsPage
+2026-05-12 00:34:52 INFO  tests.TestListener - TEST STARTED : validateGiftCard
+2026-05-12 00:34:52 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-12 00:34:53 INFO  org.example.pages.HomePage - Gift Card link clicked
+2026-05-12 00:34:56 INFO  org.example.pages.GiftcardsPage - Gift Card Page Opened
+2026-05-12 00:34:57 INFO  org.example.pages.GiftcardsPage - Gift Card Details Entered
+2026-05-12 00:34:57 INFO  org.example.pages.GiftcardsPage - Theme Selected
+2026-05-12 00:34:58 INFO  org.example.pages.GiftcardsPage - Sender Details Entered
+2026-05-12 00:34:58 INFO  org.example.pages.GiftcardsPage - Receiver Details Entered
+2026-05-12 00:34:59 ERROR tests.TestListener - TEST FAILED : validateGiftCard
+2026-05-12 00:34:59 ERROR tests.TestListener - java.lang.AssertionError: expected [Valid Email ID] but found [Invalid Email ID]
+2026-05-12 00:34:59 INFO  tests.GiftCardTest - Browser closed
+2026-05-12 00:35:04 INFO  tests.HomePageTest - Browser launched successfully
+2026-05-12 00:35:04 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-12 00:35:04 INFO  tests.TestListener - TEST STARTED : testLivingMenu
+2026-05-12 00:35:05 INFO  org.example.pages.HomePage - Living menu hovered
+2026-05-12 00:35:06 INFO  tests.TestListener - TEST PASSED : testLivingMenu
+2026-05-12 00:35:07 INFO  tests.HomePageTest - Browser closed
+2026-05-12 01:11:10 INFO  tests.BookShelvesTest - Browser launched successfully
+2026-05-12 01:11:10 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 01:11:10 INFO  tests.TestListener - TEST STARTED : openBookPage
+2026-05-12 01:11:10 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-12 01:11:12 INFO  org.example.pages.HomePage - Bookshelves searched
+2026-05-12 01:11:12 INFO  org.example.pages.BookShelvesPage - Navigated to Bookshelves Page
+2026-05-12 01:11:12 INFO  tests.TestListener - TEST PASSED : openBookPage
+2026-05-12 01:11:12 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 01:11:12 INFO  tests.TestListener - TEST STARTED : clickFilter
+2026-05-12 01:11:13 INFO  org.example.pages.BookShelvesPage - Filter button clicked
+2026-05-12 01:11:13 INFO  tests.TestListener - TEST PASSED : clickFilter
+2026-05-12 01:11:13 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 01:11:13 INFO  tests.TestListener - TEST STARTED : applyFilters
+2026-05-12 01:11:13 INFO  org.example.pages.BookShelvesPage - Applying filters
+2026-05-12 01:11:19 INFO  org.example.pages.BookShelvesPage - Filters applied
+2026-05-12 01:11:19 INFO  tests.TestListener - TEST PASSED : applyFilters
+2026-05-12 01:11:19 INFO  org.example.pages.BookShelvesPage - Initialized Page : BookShelvesPage
+2026-05-12 01:11:19 INFO  tests.TestListener - TEST STARTED : printTopProducts
+2026-05-12 01:11:19 INFO  org.example.pages.BookShelvesPage - Top 3 Products
+2026-05-12 01:11:20 INFO  tests.TestListener - TEST PASSED : printTopProducts
+2026-05-12 01:11:21 INFO  tests.BookShelvesTest - Browser closed
+2026-05-12 01:11:28 INFO  tests.GiftCardTest - Browser launched successfully
+2026-05-12 01:11:29 INFO  org.example.pages.GiftcardsPage - Initialized Page : GiftcardsPage
+2026-05-12 01:11:29 INFO  tests.TestListener - TEST STARTED : validateGiftCard
+2026-05-12 01:11:30 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-12 01:11:30 INFO  org.example.pages.HomePage - Gift Card link clicked
+2026-05-12 01:11:34 INFO  org.example.pages.GiftcardsPage - Gift Card Page Opened
+2026-05-12 01:11:36 INFO  org.example.pages.GiftcardsPage - Gift Card Details Entered
+2026-05-12 01:11:36 INFO  org.example.pages.GiftcardsPage - Theme Selected
+2026-05-12 01:11:38 INFO  org.example.pages.GiftcardsPage - Sender Details Entered
+2026-05-12 01:11:40 INFO  org.example.pages.GiftcardsPage - Receiver Details Entered
+2026-05-12 01:11:40 ERROR tests.TestListener - TEST FAILED : validateGiftCard
+2026-05-12 01:11:40 ERROR tests.TestListener - java.lang.AssertionError: expected [Valid Email ID] but found [Invalid Email ID]
+2026-05-12 01:11:40 INFO  tests.GiftCardTest - Browser closed
+2026-05-12 01:11:46 INFO  tests.HomePageTest - Browser launched successfully
+2026-05-12 01:11:46 INFO  org.example.pages.HomePage - Initialized Page : HomePage
+2026-05-12 01:11:46 INFO  tests.TestListener - TEST STARTED : testLivingMenu
+2026-05-12 01:11:48 INFO  org.example.pages.HomePage - Living menu hovered
+2026-05-12 01:11:50 INFO  tests.TestListener - TEST PASSED : testLivingMenu
+2026-05-12 01:11:50 INFO  tests.HomePageTest - Browser closed

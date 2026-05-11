@@ -1,15 +1,17 @@
 package tests;
 
+import io.qameta.allure.Attachment;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.example.utils.DriverManager;
 import org.example.utils.ReqUtils;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebDriver;
 import org.testng.ITestResult;
 import org.testng.TestListenerAdapter;
 
-public class TestListener
-        extends TestListenerAdapter {
+public class TestListener extends TestListenerAdapter {
 
     Logger log =
             LogManager.getLogger(
@@ -64,6 +66,8 @@ public class TestListener
                 result.getName()
         );
 
+        attachScreenshot();
+
         log.error(
                 "TEST FAILED : "
                         + result.getName()
@@ -72,5 +76,18 @@ public class TestListener
         log.error(
                 result.getThrowable()
         );
+    }
+
+    @Attachment(
+            value = "Failure Screenshot",
+            type = "image/png"
+    )
+    public byte[] attachScreenshot(){
+
+        return ((TakesScreenshot)
+                DriverManager.getDriver())
+                .getScreenshotAs(
+                        OutputType.BYTES
+                );
     }
 }
